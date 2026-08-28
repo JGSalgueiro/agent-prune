@@ -1,0 +1,61 @@
+{
+  "name": "agent-prune",
+  "version": "0.0.1",
+  "description": "Tool-set ablation auditing for AI agents — find which tools change (and hurt) agent behavior.",
+  "type": "module",
+  "license": "MIT",
+  "author": "Jose Salgueiro",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/JGSalgueiro/agent-prune.git",
+    "directory": "packages/npm"
+  },
+  "homepage": "https://github.com/JGSalgueiro/agent-prune#readme",
+  "bugs": {
+    "url": "https://github.com/JGSalgueiro/agent-prune/issues"
+  },
+  "keywords": [
+    "ai",
+    "agents",
+    "llm",
+    "tools",
+    "ablation",
+    "auditing",
+    "testing",
+    "tool-distraction"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "main": "./dist/index.js",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "bin": {
+    "agent-prune": "./dist/cli.js"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsup",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "prepublishOnly": "npm run build"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "tsup": "^8.0.0",
+    "tsx": "^4.7.0",
+    "typescript": "^5.4.0",
+    "vitest": "^4.0.0"
+  }
+}
