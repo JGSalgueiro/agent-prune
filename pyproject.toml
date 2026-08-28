@@ -2,8 +2,23 @@
 name = "agent-prune"
 version = "0.0.1"
 description = "Tool-set ablation auditing for AI agents — find which tools change (and hurt) agent behavior."
+readme = "README.md"
+license = "MIT"
+authors = [{ name = "Jose Salgueiro" }]
 requires-python = ">=3.11"
 dependencies = ["numpy>=1.26", "scipy>=1.11", "pydantic>=2.5", "typer>=0.9"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Developers",
+    "Programming Language :: Python :: 3",
+    "Topic :: Software Development :: Testing",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+]
+
+[project.urls]
+Homepage = "https://github.com/JGSalgueiro/agent-prune"
+Repository = "https://github.com/JGSalgueiro/agent-prune"
+Issues = "https://github.com/JGSalgueiro/agent-prune/issues"
 
 [project.optional-dependencies]
 dev = ["pytest>=8.0"]
